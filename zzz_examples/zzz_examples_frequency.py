@@ -1,0 +1,1 @@
+check "standalone scripts for studying"
